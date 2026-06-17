@@ -120,10 +120,6 @@ const Sushi = () => {
           </div>
         </section>
 
-        <section className="menu-section">
-          <SectionDivider title="Buy 1 Get 1 Free" backgroundImage={SECTION_BACKGROUNDS.bogo} />"
-        </section>
-
         <div className="menus-back-wrap">
           <Link to="/#menus" className="menus-back-btn" aria-label="Back to menus">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
