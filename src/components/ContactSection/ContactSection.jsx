@@ -32,7 +32,7 @@ const ContactSection = () => {
               
               <div className="contact-item">
                 <h3 className="contact-label">HOURS</h3>
-                <p className="contact-value">Monday - Saturday | 11:00 am - 8:30 pm</p>
+                <p className="contact-value">Monday - Saturday | 11:00 am - 3:00 pm | 5:00 pm - 8:30 pm</p>
               </div>
             </div>
             

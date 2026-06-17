@@ -18,7 +18,7 @@ const Hero = () => {
     >
       <div className="hero-content">
         <a href="#contact">
-          <button className="book-table-btn">Book a table</button>
+          <button className="book-table-btn">Contact Us</button>
         </a>
       </div>
     </section>

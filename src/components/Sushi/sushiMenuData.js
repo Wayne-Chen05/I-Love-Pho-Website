@@ -48,7 +48,7 @@ export const SUSHI = [
     name: 'Sashimi',
     options: [
       { name: 'Salmon', price: 'R 80' },
-      { name: 'Grilled', price: 'R 85' }
+      //{ name: 'Grilled', price: 'R 85' }
     ],
   },
   {
@@ -103,36 +103,37 @@ export const SUSHI = [
       { name: 'Veg', price: 'R 48' }
     ],
   },
+  //{
+    //name: 'Seared Cheese Sushi (8pcs)',
+    //options: [
+      //{ name: 'Salmon', price: 'R 95' },
+      //{ name: 'Prawn', price: 'R 90' }
+    //],
+  //},
+  //{
+    //name: 'Seared Sushi Roll (8pcs)',
+    //options: [
+      //{ name: 'Tempura Prawn', price: 'R 99' },
+      //{ name: 'Salmon', price: 'R 89' },
+      //{ name: 'Prawn', price: 'R 89' },
+      //{ name: 'Veg', price: 'R 60' }
+    //],
+  //},
   {
-    name: 'Seared Cheese Sushi (8pcs)',
+    name: 'Deep Fried Sushi (5pcs)',
     options: [
-      { name: 'Salmon', price: 'R 95' },
-      { name: 'Prawn', price: 'R 90' }
-    ],
-  },
-  {
-    name: 'Seared Sushi Roll (8pcs)',
-    options: [
-      { name: 'Tempura Prawn', price: 'R 99' },
-      { name: 'Salmon', price: 'R 89' },
-      { name: 'Prawn', price: 'R 89' },
+      { name: 'Salmon', price: 'R 65' },
+      { name: 'Prawn', price: 'R 65' },
+      { name: 'Crab', price: 'R 60' },
       { name: 'Veg', price: 'R 60' }
     ],
   },
-  {
-    name: 'Fried Sushi (5pcs)',
-    options: [
-      { name: 'Salmon California Roll', price: 'R 65' },
-      { name: 'Fried Salmon Roll', price: 'R 60' },
-      { name: 'Crab Spicy Roll', price: 'R 55' }
-    ],
-  },
-  {
-    name: 'Mixed Roses (4pcs)',
-    options: [
-      { name: '1pc Prawn, 1pc Avo, 1pc Crab, 1pc Original', price: 'R 85' }
-    ],
-  },
+  //{
+    //name: 'Mixed Roses (4pcs)',
+    //options: [
+      //{ name: '1pc Prawn, 1pc Avo, 1pc Crab, 1pc Original', price: 'R 85' }
+    //],
+  //},
   {
     name: 'Golden Roll',
     options: [
@@ -170,39 +171,39 @@ export const SUSHI_PLATTERS = [
     description: '8pcs Prawn sandwich, 4pcs Tempura rainbow, 2pcs Prawn nigiri, 1pc Prawn handroll, 8pcs Prawn maki.', 
     price: 'R 229' 
   },
-  { image: rainbowPlatter, 
-    name: 'B. Rainbow Platter (19pcs)', 
-    description: '8pcs Salmon california, 8pcs Salmon rainbow, 3pcs, Salmon roses.', 
-    price: 'R 229' 
-  },
+  //{ image: rainbowPlatter, 
+    //name: 'B. Rainbow Platter (19pcs)', 
+    //description: '8pcs Salmon california, 8pcs Salmon rainbow, 3pcs, Salmon roses.', 
+    //price: 'R 229' 
+  //},
   { image: deepFriedPlatter, 
-    name: 'C. Deep Fried Platter (20pcs)', 
+    name: 'B. Deep Fried Platter (20pcs)', 
     description: '4pcs Prawn sandwich, 4pcs Salmon california, 4pcs Dragon flower, 8pcs Fried salmon.', 
     price: 'R 199' 
   },
-  { image: chefsPlatter, 
-    name: "D. Chef's Platter (16pcs)", 
-    description: '4pcs Salmon roses, 4pcs Dragon flower roll, 4pcs Mixed roses, 4pcs Tempura rainbow.', 
-    price: 'R 199' 
-  },
+  //{ image: chefsPlatter, 
+    //name: "D. Chef's Platter (16pcs)", 
+    //description: '4pcs Salmon roses, 4pcs Dragon flower roll, 4pcs Mixed roses, 4pcs Tempura rainbow.', 
+    //price: 'R 199' 
+  //},
   { image: tempuraPlatter, 
-    name: 'E. Tempura Platter (16pcs)', 
+    name: 'C. Tempura Platter (16pcs)', 
     description: '4pcs Deep fried california, 4pcs Dragon flower, 4pcs Tempura rainbow, 4pcs Rock prawn roll.', 
     price: 'R 169' 
   },
   { image: salmonLunch, 
-    name: 'F. Salmon Lunch (18pcs)', 
+    name: 'D. Salmon Lunch (18pcs)', 
     description: '4pcs Fashion sandwich, 4pcs Rainbow roll, 8pcs Salmon maki, 2pcs Roses.', 
     price: 'R 179' 
   },
-  { image: vegPlatter, 
-    name: 'G. Veg Platter (19pcs)', 
-    description: '8pcs Veg sandwich, 8pcs Avo maki, 2pcs Avo nigiri, 1pc Avo handroll.', 
-    price: 'R 149' 
-  },
-  { image: sixFlavours, 
-    name: '6 Flavours Nigiri (6pcs)', 
-    description: '1pc Original, 1pc Spicy, 1pc Sweet chilli, 1pc Teriyaki, 1pc Caviar, 1pc Black pepper.', 
-    price: 'R 99' 
-  }
+  //{ image: vegPlatter, 
+    //name: 'G. Veg Platter (19pcs)', 
+    //description: '8pcs Veg sandwich, 8pcs Avo maki, 2pcs Avo nigiri, 1pc Avo handroll.', 
+    //price: 'R 149' 
+  //},
+  //{ image: sixFlavours, 
+    //name: '6 Flavours Nigiri (6pcs)', 
+    //description: '1pc Original, 1pc Spicy, 1pc Sweet chilli, 1pc Teriyaki, 1pc Caviar, 1pc Black pepper.', 
+    //price: 'R 99' 
+  //}
 ];
