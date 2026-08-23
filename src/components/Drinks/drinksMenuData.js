@@ -40,17 +40,17 @@ export const COFFEE_MENU = [
   { image: hotCoffee, 
     name: 'Vietnamese Hot Coffee (Cà phê đen)', 
     description: 'Strong brewed coffee slow dripped through a phin filter, into a cup with sweetened condensed milk.', 
-    price: 'R 50' 
+    price: 'R 60' 
   },
   { image: iceCoffee, 
     name: 'Vietnamese Ice Coffee (Cà phê đá)', 
     description: 'Ice submerged in strong brewed coffee with sweetened condensed milk.', 
-    price: 'R 50' 
+    price: 'R 60' 
   },
   { image: eggCoffee, 
     name: 'Vietnamese Egg Coffee (Cà phê trứng)', 
     description: 'Strong brewed coffee with sweetened condensed milk, topped with a layer of egg cream.', 
-    price: 'R 65' 
+    price: 'R 75' 
   },
 ];
 
@@ -73,16 +73,15 @@ export const TEA_MENU = [
 ];
 
 export const COOLDRINKS = [
-  { name: 'Still/Sparkling Water', price: 'R 20' },
-  { name: 'Coke', price: 'R 25' },
-  { name: 'Sprite', price: 'R 25' },
-  { name: 'Fanta', price: 'R 25' },
-  { name: 'Lipton Ice Tea', price: 'R 25' },
-  { name: 'Sparletta', price: 'R 25' },
-  { name: 'Liquifruit', price: 'R 25' },
-  { name: 'Cappy Juice', price: 'R 25' },
-  { name: 'Appletiser', price: 'R 35' },
-  { name: 'Grapetiser', price: 'R 35' },
-  { name: 'Coconut water', price: 'R 35' },
-  { name: 'Plum Green tea', price: 'R 35' },
+  { name: 'Still/Sparkling Water', price: 'R 25' },
+  { name: 'Cappy Juice', price: 'R 30' },
+  { name: 'Coke', price: 'R 30' },
+  { name: 'Sparletta', price: 'R 30' },
+  { name: 'Sprite', price: 'R 30' },
+  { name: 'Grapetiser/Appletiser', price: 'R 40' },
+  { name: 'Fanta', price: 'R 30' },
+  { name: 'Plum Green Ice Tea', price: 'R 40' },
+  { name: 'Lipton Ice Tea', price: 'R 30' }, 
+  { name: 'Coconut Water', price: 'R 40' }, 
+
 ];

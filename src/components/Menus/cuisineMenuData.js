@@ -72,9 +72,10 @@ export const STARTERS = [
     name: 'Fresh Spring Rolls (1pc) (Gỏi cuốn)', 
     description: 'Rice paper rolls filled with a mix of veg/chicken/prawn, herbs, pickles, vermicelli noodles and fresh vegetables. Served with fish sauce.', 
     options: [
-      { name: 'Veg', price: 'R 30' },
-      { name: 'Chicken', price: 'R 40' },
-      { name: 'Prawn', price: 'R 45' }
+      { name: 'Veg', price: 'R 35' },
+      { name: 'Tofu', price: 'R 45' },
+      { name: 'Chicken', price: 'R 45' },
+      { name: 'Prawn', price: 'R 50' }
     ]
   },
   { 
@@ -82,10 +83,10 @@ export const STARTERS = [
     name: 'Fried Spring Rolls (3pcs) (Chả giò)', 
     description: 'Vegetables, dried mushroom, glass noodles with veg/chicken/beef/prawn. Served with sweet chilli sauce.', 
     options: [
-      { name: 'Veg', price: 'R 45' },
-      { name: 'Chicken', price: 'R 50' },
-      { name: 'Beef', price: 'R 55' },
-      { name: 'Prawn', price: 'R 60 '}
+      { name: 'Veg', price: 'R 50' },
+      { name: 'Chicken', price: 'R 55' },
+      { name: 'Beef', price: 'R 60' },
+      { name: 'Prawn', price: 'R 65 '}
     ]
   },
   { 
@@ -93,9 +94,9 @@ export const STARTERS = [
     name: 'Banh Mi', 
     description: 'Baguette filled with egg spread, pate, fresh vegetables, pickles and tofu/chicken/beef.', 
     options: [
-      { name: 'Chicken', price: 'R 80' },
-      { name: 'Beef', price: 'R 80' },
-      { name: 'Tofu', price: 'R 80 '}
+      { name: 'Chicken', price: 'R 85' },
+      { name: 'Beef', price: 'R 85' },
+      { name: 'Tofu', price: 'R 85 '}
     ]
   },
   { 
@@ -103,45 +104,45 @@ export const STARTERS = [
     name: 'Dumplings (5pcs)', 
     description: 'Crispy-bottomed, pan-fried dumplings with a juicy savoury filling. Served with soy sauce.', 
     options: [
-      { name: 'Veg', price: 'R 65' },
-      { name: 'Chicken', price: 'R 65' }
+      { name: 'Veg', price: 'R 70' },
+      { name: 'Chicken', price: 'R 70' }
     ]
   },
   { image: prawnDimSum, 
     name: 'Prawn Dim Sum (4pcs)', 
     description: 'Bite-sized chinese delicacy, steamed. Perfect for sharing. Served with soy sauce.', 
-    price: 'R 65' 
+    price: 'R 70' 
   },
   { image: kfc, 
     name: 'Korean Fried Chicken Wings', 
     description: 'Crispy, fried wings glazed in gochujang', 
     options: [
-      { name: '6 pieces', price: 'R 80' },
-      { name: '12 pieces', price: 'R 140' }
+      { name: '6 pieces', price: 'R 90' },
+      { name: '12 pieces', price: 'R 155' }
     ] 
   },
   { image: crispyWontons, 
     name: 'Crispy Wontons (5pcs)', 
     description: 'Golden fried wontons with chicken/prawn filling. Served with sweet chilli sauce.', 
     options: [
-      { name: 'Chicken', price: 'R 50' },
-      { name: 'Prawn', price: 'R 65' }
+      { name: 'Chicken', price: 'R 55' },
+      { name: 'Prawn', price: 'R 70' }
     ] 
   },
   { image: prawnTempura, 
     name: 'Prawn Tempura (4pcs)', 
     description: 'Lightly battered and crispy fried prawns. Served with special sauce.', 
-    price: 'R 60' 
+    price: 'R 65' 
   },
   { image: meatballs, 
     name: 'Home-Made Fried Beef Meatballs (4pcs)',
     description: 'Delicious, tender beef meatballs. Served with sweet chilli sauce.', 
-    price: 'R 60' 
+    price: 'R 65' 
   },
   { image: chineseShrimpChips, 
     name: 'Chinese Shrimp Chips', 
     description: 'Light, crispy crackers with a savoury shrimp flavour.', 
-    price: 'R 30' 
+    price: 'R 35' 
   },
 ];
 
@@ -149,86 +150,86 @@ export const MAINS = [
   { image: beefPho, 
     name: 'Beef Noodle Soup (Phở bò)', 
     description: 'Fragrant Vietnamese beef broth with rice noodles, tender beef slices, home-made beef meatballs, bean sprouts, onion and fresh herbs.', 
-    price: 'R 130' 
+    price: 'R 150' 
   },
   { 
     image: chickenPho, 
     name: 'Chicken Noodles Soup (Phở gà)', 
     description: 'Fragrant Vietnamese chicken broth with rice noodles, tender chicken, home-made chicken meatballs, bean sprouts, onion and fresh herbs.', 
-    price : 'R 120'
+    price : 'R 140'
   },
   { image: friedNoodles, 
     name: 'Fried Noodles (Mì xào)', 
     description: 'Stir-fried noodles with vegetables and tofu/chicken/beef/prawn.', 
     options: [
-      { name: 'Veg/Tofu', price: 'R 99' },
-      { name: 'Chicken', price: 'R 120' },
-      { name: 'Beef', price: 'R 120' },
-      { name: 'Prawn', price: 'R 130' }  
+      { name: 'Veg/Tofu', price: 'R 119' },
+      { name: 'Chicken', price: 'R 140' },
+      { name: 'Beef', price: 'R 140' },
+      { name: 'Prawn', price: 'R 150' }  
     ] 
   },
   { image: friedRice, 
     name: 'Fried Rice (Cơm chiên)', 
     description: 'Wok-tossed rice with vegetables and egg/chicken/beef/prawn. Served with fish sauce.', 
     options: [
-      { name: 'Veg/Tofu', price: 'R 99' },
-      { name: 'Chicken', price: 'R 120' },
-      { name: 'Beef', price: 'R 120' },
-      { name: 'Prawn', price: 'R 130' }  
+      { name: 'Veg/Tofu', price: 'R 119' },
+      { name: 'Chicken', price: 'R 140' },
+      { name: 'Beef', price: 'R 140' },
+      { name: 'Prawn', price: 'R 150' }  
     ]
   },
   { 
     image: pepperSteak, 
     name: 'Taiwanese Black Pepper Steak Noodles', 
     description: 'Steak with noodles in a rich, peppery sauce, paired with a sunny side up egg.', 
-    price: 'R 170'
+    price: 'R 190'
   },
   { image: stirFry, 
     name: 'Stir Fry (Xào thập cẩm)', 
     description: 'Delicious mix of meat and vegetables in a savoury sauce. Served with steamed rice.', 
     options: [
-      { name: 'Veg/Tofu', price: 'R 100' },
-      { name: 'Chicken', price: 'R 120' },
-      { name: 'Beef', price: 'R 120' },
-      { name: 'Prawn', price: 'R 130' }  
+      { name: 'Veg/Tofu', price: 'R 120' },
+      { name: 'Chicken', price: 'R 140' },
+      { name: 'Beef', price: 'R 140' },
+      { name: 'Prawn', price: 'R 150' }  
     ] 
   },
   { image: sweetAndSour, 
     name: 'Sweet and Sour Chicken (Gà xào chua ngọt)', 
     description: 'Tasty chicken tossed in sweet and sour sauce. Served with steamed rice.', 
-    price: 'R 135' 
+    price: 'R 150' 
   },
   { image: springRollBowl, 
     name: 'Spring Roll Bowl (Bún chả giò)', 
     description: '3 Spring rolls with vermicelli, green salad, peanuts, mint, pickle and cucumber. Served with fish sauce.', 
     options: [
-      { name: 'Veg', price: 'R 95' },
-      { name: 'Chicken', price: 'R 100' },
-      { name: 'Beef', price: 'R 100' },
-      { name: 'Prawn', price: 'R 110' }  
+      { name: 'Veg', price: 'R 115' },
+      { name: 'Chicken', price: 'R 120' },
+      { name: 'Beef', price: 'R 120' },
+      { name: 'Prawn', price: 'R 130' }  
     ]
   },
   { image: vegVerm, 
     name: 'Vegetarian Vermicelli Bowl (Bún chay)', 
     description: 'Vermicelli rice noodles with peanuts, fresh vegetables and herbs. Served with fish sauce.', 
-    price: 'R 90' 
+    price: 'R 110' 
   },
   { image: chickenVerm, 
     name: 'Grilled Chicken Vermicelli Bowl (Bún thịt nướng)', 
     description: 'Vermicelli rice noodles topped with marinated grilled chicken, peanuts and fresh vegetables and herbs. Served with fish sauce.', 
-    price: 'R 100' 
+    price: 'R 120' 
   },
   { image: beefVerm, 
     name: 'Grilled Beef Ball Vermicelli Bowl (Bún bò viên)', 
     description: 'Vermicelli rice noodles topped with tender beef meatballs, peanuts and fresh vegetables and herbs. Served with fish sauce.', 
-    price: 'R 100' 
+    price: 'R 120' 
   },
   { image: soupCombo, 
     name: 'Soup Combo', 
     description: 'Pho, half banh mi, beansprouts and vietnamese ice coffee (drink can be swapped).', 
     options: [
-      { name: 'Chicken', price: 'R 190' },
-      { name: 'Beef', price: 'R 200' }
+      { name: 'Chicken', price: 'R 210' },
+      { name: 'Beef', price: 'R 230' }
     ] 
   },
 ];
@@ -237,7 +238,7 @@ export const DESSERTS = [
   { image: avoIce, 
     name: 'Vietnamese Avocado Ice Cream (Kem bơ)', 
     description: 'Creamy, smooth avocado blend, topped with with vanilla ice cream and peanuts.', 
-    price: 'R 60' 
+    price: 'R 70' 
   },
   { image: redBean, 
     name: 'Fried Red Bean Sesame Balls', 
@@ -251,6 +252,6 @@ export const DESSERTS = [
     image: bananaIce,
     name: 'Banana Ice Cream (Kem chuối chiên)', 
     description: 'Fried banana served with vanilla ice cream, topped with chocolate sauce.', 
-    price: 'R 75'
+    price: 'R 85'
   },
 ];
